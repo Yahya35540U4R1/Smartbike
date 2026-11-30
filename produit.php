@@ -67,6 +67,7 @@ function echapper(string $valeur): string
     return htmlspecialchars($valeur, ENT_QUOTES, 'UTF-8');
 }
 ?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
