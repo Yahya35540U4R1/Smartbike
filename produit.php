@@ -108,6 +108,8 @@ function echapper(string $valeur): string
         </ul>
 
         <p><a href="index.php">Retour à l'accueil</a></p>
+        <p><a href="contact.php">Contactez-nous</a></p>
+        <p><a href="about.php">À propos de Smartbike</a></p>
     <?php endif; ?>
 </body>
 </html>
