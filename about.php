@@ -5,7 +5,6 @@ $pageDescription = 'Découvrez l’histoire, la mission, les valeurs et l’atel
 $currentPage = 'about';
 
 require_once __DIR__ . '/includes/header.php';
-?>
 
 <main id="contenu-principal" class="about-page">
     <section class="about-hero">
@@ -51,6 +50,4 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 </main>
 
-<?php
-require_once __DIR__ . '/includes/footer.php';
 ?>
