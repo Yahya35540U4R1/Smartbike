@@ -1,4 +1,3 @@
-
 <?php
 $velos = [
     [
@@ -23,7 +22,6 @@ $velos = [
     ]
 ];
 echo "Bienvenue chez Smartbike !";
-
 ?>
 
 <!DOCTYPE html>
