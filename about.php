@@ -4,7 +4,7 @@ $pageTitle = 'À propos de Smartbike — Mobilité électrique urbaine';
 $pageDescription = 'Découvrez l’histoire, la mission, les valeurs et l’atelier de Smartbike, créateur du vélo électrique Bike5.';
 $currentPage = 'about';
 
-require_once __DIR__ . '/includes/header.php';
+require_once __DIR__ . '/inclure/header.php';
 
 <main id="contenu-principal" class="about-page">
     <section class="about-hero">
@@ -49,5 +49,5 @@ require_once __DIR__ . '/includes/header.php';
         </figure>
     </section>
 </main>
-
+require_once __DIR__ . '/includes/footer.php';
 ?>
