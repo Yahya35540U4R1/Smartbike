@@ -21,7 +21,6 @@ $velos = [
         "description" => "Découvrez le BikeFirst de Smartbike."
     ]
 ];
-echo "Bienvenue chez Smartbike !";
 ?>
 
 <!DOCTYPE html>
@@ -94,19 +93,15 @@ echo "Bienvenue chez Smartbike !";
 
                 <div class="velos-container">
 
-                    <?php foreach ($velos as $velo) { ?>
-
-                    <article class="velo">
-                        <h3><?php echo $velo["nom"]; ?></h3>
-
-                        <p><?php echo $velo["description"]; ?></p>
-
-                        <a href="produit.php?modele=<?php echo $velo["modele"]; ?>">
-                            Découvrir
-                        </a>
-                    </article>
-
-                    <?php } ?>
+                    <?php foreach ($velos as $velo): ?>
+                        <article class="velo">
+                            <h3><?php echo htmlspecialchars($velo['nom'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                            <p><?php echo htmlspecialchars($velo['description'], ENT_QUOTES, 'UTF-8'); ?></p>
+                            <a href="produit.php?modele=<?php echo rawurlencode($velo['modele']); ?>">
+                                Découvrir
+                            </a>
+                        </article>
+                    <?php endforeach; ?>
 
                 </div>
 
