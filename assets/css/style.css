@@ -242,3 +242,104 @@ footer {
         width: 75%;
     }
 }
+
+
+/* PAGE PRODUIT */
+
+body {
+    background-color: #f0fdf4;
+}
+
+/* Titre principal */
+body > h1 {
+    background-color: #14532d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Titres */
+body h2,
+body h3 {
+    color: #14532d;
+    margin-bottom: 20px;
+}
+
+/* Contenu de la page */
+body > p,
+body > h2,
+body > h3,
+body > img,
+body > table,
+body > ul {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1100px;
+}
+
+/* Image du vélo */
+body > img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: contain;
+    margin-top: 25px;
+}
+
+/* Tableau technique */
+body > table {
+    width: 90%;
+    border-collapse: collapse;
+    background-color: white;
+    border: none;
+}
+
+body > table th,
+body > table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Modèles similaires */
+body > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+body > ul li {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+body a {
+    color: #16a34a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body a:hover {
+    color: #14532d;
+    text-decoration: underline;
+}
+
+/* Adaptation téléphone */
+@media (max-width: 600px) {
+    body > h1 {
+        font-size: 25px;
+    }
+
+    body > img {
+        height: 220px;
+    }
+
+    body > table {
+        width: 95%;
+    }
+}

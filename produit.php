@@ -7,6 +7,7 @@ if (isset($_GET['modele']) && isset($velo[$_GET['modele']])) {
     $produit = null;
 }
 ?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
