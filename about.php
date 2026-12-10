@@ -8,7 +8,8 @@ $currentPage = 'about';
 // require_once évite de charger ce fichier plusieurs fois.
 require_once __DIR__ . '/include/header.php';
 ?>
-
+<!DOCTYPE html>
+<html lang="fr">
 <main id="contenu-principal" class="about-page">
 
     <!-- Présentation rapide de l’entreprise -->
@@ -80,6 +81,7 @@ require_once __DIR__ . '/include/header.php';
     </section>
 
 </main>
+</html>
 
 <?php
 // Charge le pied de page commun à toutes les pages.
