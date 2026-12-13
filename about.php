@@ -12,6 +12,14 @@ require_once __DIR__ . '/include/header.php';
 <html lang="fr">
 <main id="contenu-principal" class="about-page">
 
+ 
+<head>
+    <meta charset="UTF-8">
+    <title>Produit</title>
+</head>
+<body>
+
+
     <!-- Présentation rapide de l’entreprise -->
     <section class="about-hero" aria-labelledby="titre-about">
         <h1 id="titre-about">À propos de Smartbike</h1>
@@ -81,6 +89,8 @@ require_once __DIR__ . '/include/header.php';
     </section>
 
 </main>
+
+</body>
 </html>
 
 <?php
