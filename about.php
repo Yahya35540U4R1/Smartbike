@@ -73,8 +73,11 @@ require_once DIR . '/include/header.php';
             <figure class="atelier-figure">
                 <!-- src = chemin relatif vers l'image ; alt = texte alternatif si l'image ne charge pas ; loading="lazy" diffère le chargement. -->
                 <img
-                    src="assets/img/atelier-smartbike.webp"
-                    alt="Équipe Smartbike travaillant sur l'assemblage et le contrôle qualité des vélos électriques dans l'atelier"
+                    src="Pony réimplante la fabrication de ses vélos électriques sur le ...
+https://www.bing.com/images/search?q=&view=detailv2&id=3A58F8829C2554A8AADCAF8F69B9A677DFEB9099&ccid=wiambY5L&iss=fav&FORM=SVIM01&idpview=singleimage&mediaurl=https%253a%252f%252fwww.todiffusion.com%252fwp-content%252fuploads%252f2025%252f10%252fPony-reimplante-la-fabrication-de-ses-velos-electriques-sur-le-territoire-francais.jpg&expw=1344&exph=768&thid=OIP.wiambY5L7GunxIAeYr27HwHaEO
+www.todiffusion.com
+"
+                    alt="Équipe travaillant sur l'assemblage et le contrôle qualité des vélos électriques dans l'atelier"
                     loading="lazy"
                 >
                 <figcaption>
