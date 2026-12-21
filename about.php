@@ -22,6 +22,7 @@ require_once DIR . '/include/header.php';
 </head>
 <body>
     <!-- Conteneur principal unique de la page (bon réflexe accessibilité + ciblage CSS). -->
+   <style>
     <main id="contenu-principal" class="about-page">
 <!-- Bloc d'introduction (hero) avec un seul <h1> pour la hiérarchie SEO/accessibilité. -->
         <section class="about-hero" aria-labelledby="titre-about">
@@ -83,6 +84,7 @@ require_once DIR . '/include/header.php';
         </section>
 
     </main>
+       </style>
 
     <!-- Inclut le pied de page commun à toutes les pages du site. -->
     <?php require_once DIR . '/include/footer.php'; ?>
