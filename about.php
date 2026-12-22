@@ -6,7 +6,7 @@ $currentPage = 'about'; // Sert souvent à mettre la classe "active" sur le lien
 
 // DIR représente le dossier actuel du fichier about.php ; require_once charge header.php une seule fois.
 // Si header.php plante, PHP s'arrête (contrairement à include qui continue).
-require_once DIR . '/include/header.php';
+require_once __DIR__ . '/include/header.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -87,6 +87,6 @@ require_once DIR . '/include/header.php';
        </style>
 
     <!-- Inclut le pied de page commun à toutes les pages du site. -->
-    <?php require_once DIR . '/include/footer.php'; ?>
+    <?php require_once __DIR__ . '/include/footer.php'; ?>
 </body>
 </html>
