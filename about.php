@@ -73,7 +73,7 @@ require_once DIR . '/include/header.php';
             <figure class="atelier-figure">
                 <!-- src = chemin relatif vers l'image ; alt = texte alternatif si l'image ne charge pas ; loading="lazy" diffère le chargement. -->
                 <img
-                    src=""
+                    src="assets/img/Ateliet Bike.jpg"
                     alt="Équipe travaillant sur l'assemblage et le contrôle qualité des vélos électriques dans l'atelier"
                     loading="lazy"
                 >
